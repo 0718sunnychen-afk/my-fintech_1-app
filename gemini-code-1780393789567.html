@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTech Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <select id="monthSelect"></select>
+            <h1>財務儀表板</h1>
+        </header>
+
+        <section class="dashboard">
+            <div class="glass-card balance-overview">
+                <p>本月結餘</p>
+                <h2 id="totalBalance">$0</h2>
+            </div>
+            
+            <div class="glass-card">
+                <canvas id="trendChart"></canvas>
+            </div>
+        </section>
+
+        <section class="input-section">
+            <div class="glass-card">
+                <input type="number" id="incomeInput" placeholder="每月薪水">
+                <div id="expensesForm">
+                    <input type="number" data-key="rent" placeholder="房貸">
+                    <input type="number" data-key="water" placeholder="水費">
+                    <input type="number" data-key="elec" placeholder="電費">
+                    <input type="number" data-key="gas" placeholder="瓦斯費">
+                    <input type="number" data-key="mgmt" placeholder="管理費">
+                    <input type="number" data-key="ins" placeholder="保險費">
+                    <input type="number" data-key="phone" placeholder="手機費">
+                    <input type="number" data-key="trans" placeholder="交通費">
+                    <input type="number" data-key="save" placeholder="房貸儲蓄">
+                    <input type="number" data-key="daily" placeholder="日常支出">
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
